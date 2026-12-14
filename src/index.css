@@ -1,6 +1,5 @@
 @import "tailwindcss";
 
-
 @theme {
   --color-navy: #0a1f44;
   --color-royal: #1e4fd8;
@@ -15,14 +14,17 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
 }
+
 body {
-  @apply font-sans text-navy bg-white antialiased;
+  @apply overflow-x-hidden font-sans text-navy bg-white antialiased;
 }
+
 :focus-visible {
   outline: 3px solid #5cb8ff;
   outline-offset: 3px;
   border-radius: 6px;
 }
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
